@@ -1,0 +1,92 @@
+[
+    {
+        "BorrowId": 0,
+        "CustomerId": 1,
+        "BookId": 4,
+        "BorrowDate": "2023-07-10T15:00:03.153Z",
+        "ReturnDate": "2023-07-13T15:00:03.153Z",
+        "DeviceName": "DESKTOP-PU165U4",
+        "CreatedDate": "2023-07-24T18:00:00.000Z",
+        "UpdatedDate": "2023-07-26T18:00:00.000Z"
+    },
+    {
+        "BorrowId": 0,
+        "CustomerId": 1,
+        "BookId": 15,
+        "BorrowDate": "2023-07-10T15:02:03.153Z",
+        "ReturnDate": "2023-07-13T15:02:03.153Z",
+        "DeviceName": "DESKTOP-PU165U4",
+        "CreatedDate": "2023-07-24T18:00:00.000Z",
+        "UpdatedDate": "2023-07-26T18:00:00.000Z"
+    },
+    {
+        "BorrowId": 0,
+        "CustomerId": 1,
+        "BookId": 21,
+        "BorrowDate": "2023-07-10T15:03:03.153Z",
+        "ReturnDate": "2023-07-13T15:03:03.153Z",
+        "DeviceName": "DESKTOP-PU165U4",
+        "CreatedDate": "2023-07-24T18:00:00.000Z",
+        "UpdatedDate": "2023-07-26T18:00:00.000Z"
+    },
+    {
+        "BorrowId": 0,
+        "CustomerId": 2,
+        "BookId": 9,
+        "BorrowDate": "2023-07-14T11:00:03.153Z",
+        "ReturnDate": "2023-07-17T11:00:03.153Z",
+        "DeviceName": "DESKTOP-PU165U4",
+        "CreatedDate": "2023-07-24T18:00:00.000Z",
+        "UpdatedDate": "2023-07-26T18:00:00.000Z"
+    },
+    {
+        "BorrowId": 0,
+        "CustomerId": 2,
+        "BookId": 6,
+        "BorrowDate": "2023-07-14T11:01:03.153Z",
+        "ReturnDate": "2023-07-17T11:01:03.153Z",
+        "DeviceName": "DESKTOP-PU165U4",
+        "CreatedDate": "2023-07-24T18:00:00.000Z",
+        "UpdatedDate": "2023-07-26T18:00:00.000Z"
+    },
+    {
+        "BorrowId": 0,
+        "CustomerId": 3,
+        "BookId": 12,
+        "BorrowDate": "2023-07-14T17:00:03.153Z",
+        "ReturnDate": "2023-07-17T17:00:03.153Z",
+        "DeviceName": "DESKTOP-PU165U4",
+        "CreatedDate": "2023-07-24T18:00:00.000Z",
+        "UpdatedDate": "2023-07-26T18:00:00.000Z"
+    },
+    {
+        "BorrowId": 0,
+        "CustomerId": 4,
+        "BookId": 33,
+        "BorrowDate": "2023-07-15T15:00:03.153Z",
+        "ReturnDate": "2023-07-18T15:00:03.153Z",
+        "DeviceName": "DESKTOP-PU165U4",
+        "CreatedDate": "2023-07-24T18:00:00.000Z",
+        "UpdatedDate": "2023-07-26T18:00:00.000Z"
+    },
+    {
+        "BorrowId": 0,
+        "CustomerId": 4,
+        "BookId": 24,
+        "BorrowDate": "2023-07-15T15:00:03.153Z",
+        "ReturnDate": "2023-07-18T15:00:03.153Z",
+        "DeviceName": "DESKTOP-PU165U4",
+        "CreatedDate": "2023-07-24T18:00:00.000Z",
+        "UpdatedDate": "2023-07-26T18:00:00.000Z"
+    },
+    {
+        "BorrowId": 0,
+        "CustomerId": 5,
+        "BookId": 11,
+        "BorrowDate": "2023-07-16T15:00:03.153Z",
+        "ReturnDate": "2023-07-16T15:00:03.153Z",
+        "DeviceName": "DESKTOP-PU165U4",
+        "CreatedDate": "2023-07-24T18:00:00.000Z",
+        "UpdatedDate": "2023-07-26T18:00:00.000Z"
+    }
+]
